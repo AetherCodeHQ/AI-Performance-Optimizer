@@ -23,12 +23,12 @@ Every developer needs ai performance optimizer — but existing tools are either
 
 ## Features
 
-- **CPU/Memory profiling** — CPU/Memory profiling
-- **AI-powered optimization suggestions** — AI-powered optimization suggestions
-- **Before/after performance comparison** — Before/after performance comparison
-- **Continuous monitoring mode** — Continuous monitoring mode
-- **Integration with popular profilers** — Integration with popular profilers
-- **Export reports to JSON/HTML** — Export reports to JSON/HTML
+- CPU/Memory profiling
+- AI-powered optimization suggestions
+- Before/after performance comparison
+- Continuous monitoring mode
+- Integration with popular profilers
+- Export reports to JSON/HTML
 
 ## Quick Start
 
