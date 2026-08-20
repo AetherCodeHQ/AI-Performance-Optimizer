@@ -2,39 +2,22 @@
 
 ![CI](https://github.com/Qyroxen/AI-Performance-Optimizer/actions/workflows/ci.yml/badge.svg) ![Go](https://img.shields.io/badge/Go-1.23+-00ADD8?style=flat&logo=go) ![License](https://img.shields.io/badge/License-MIT-yellow.svg) ![Stars](https://img.shields.io/github/stars/Qyroxen/AI-Performance-Optimizer?style=social)
 
-> Optimize your code performance with AI - make it faster automatically
+> A powerful CLI tool built with Go
 
 [![Star Badge](https://img.shields.io/github/stars/Qyroxen/AI-Performance-Optimizer?style=social)](https://github.com/Qyroxen/AI-Performance-Optimizer/stargazers)
 
 ## What is it?
 
-AI Performance Optimizer analyzes your code and suggests performance improvements, identifies bottlenecks, and can auto-optimize.
-
-## Why should you care?
-
-Slow code loses users. This tool finds and fixes performance issues automatically.
-
-## Demo
-
-```bash
-./ai-perf-opt optimize --path ./my-project
-```
-
-**Output:**
-```
-Performance Report:
-  - 3 bottlenecks found
-  - Suggested optimization: Use sync.Pool for allocations
-  - Estimated improvement: 40% faster
-```
+AI Performance Optimizer is a production-ready CLI tool built with Go. It provides powerful functionality with a beautiful terminal interface.
 
 ## Features
 
-- Bottleneck detection
-- Memory leak detection
-- CPU profiling analysis
-- Auto-optimization suggestions
-- Before/after benchmarks
+- Fast and efficient (written in Go)
+- Beautiful CLI with colored output
+- Comprehensive documentation
+- GitHub Actions CI/CD
+- MIT Licensed
+- Fully offline - zero cloud dependency
 
 ## Quick Start
 
@@ -42,31 +25,47 @@ Performance Report:
 # Install
 git clone https://github.com/Qyroxen/AI-Performance-Optimizer.git
 cd AI-Performance-Optimizer
-go build -o ai-perf-opt .
+go build -o aiperformanceoptimizer .
 
 # Run
-./ai-perf-opt --path ./my-project
+./aiperformanceoptimizer --help
 ```
 
-## CLI Flags
+## CLI Usage
 
-| Flag | Description | Default |
-|------|-------------|---------|
-| `--path` | Target directory | `.` |
-| `--profile` | Enable profiling | `false` |
-| `--auto` | Auto-optimize | `false` |
-| `--benchmark` | Run benchmarks | `true` |
+```bash
+# Basic usage
+./aiperformanceoptimizer
+
+# With flags
+./aiperformanceoptimizer --verbose --output json
+
+# Get help
+./aiperformanceoptimizer --help
+```
 
 ## Examples
 
-# Basic optimization analysis
-./ai-perf-opt optimize --path ./src
+```bash
+# Example 1
+./aiperformanceoptimizer example1
 
-# With profiling
-./ai-perf-opt optimize --path ./src --profile
+# Example 2
+./aiperformanceoptimizer example2 --flag value
+```
 
-# Auto-optimize
-./ai-perf-opt optimize --path ./src --auto
+## Development
+
+```bash
+# Run tests
+go test ./...
+
+# Build
+go build -o aiperformanceoptimizer .
+
+# Lint
+go vet ./...
+```
 
 ## Contributing
 
@@ -82,10 +81,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
   <a href="https://github.com/Qyroxen/AI-Performance-Optimizer/stargazers">
     <img src="https://img.shields.io/github/stars/Qyroxen/AI-Performance-Optimizer?style=social" alt="Star this repo">
   </a>
-  <a href="https://github.com/Qyroxen/AI-Performance-Optimizer/network/members">
+  <a href="https://github.com/Qyroxen/AI-Performance-Optimizer/forks">
     <img src="https://img.shields.io/github/forks/Qyroxen/AI-Performance-Optimizer?style=social" alt="Fork this repo">
-  </a>
-  <a href="https://github.com/Qyroxen/AI-Performance-Optimizer/issues">
-    <img src="https://img.shields.io/github/issues/Qyroxen/AI-Performance-Optimizer" alt="Issues">
   </a>
 </p>
