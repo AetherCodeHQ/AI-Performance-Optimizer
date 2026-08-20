@@ -6,7 +6,7 @@ Thank you for your interest in contributing! 🎉
 
 ### 1. Fork the Repository
 ```bash
-git clone https://github.com/Qyroxen/AI-Performance-Optimizer.git
+git clone https://github.com/AetherCodeHQ/AI-Performance-Optimizer.git
 cd AI-Performance-Optimizer
 ```
 
